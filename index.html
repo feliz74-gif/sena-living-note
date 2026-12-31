@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>세나의 살림 노트 | 추천템 링크 모음</title>
+<meta name="description" content="고민은 제가 대신, 사기 전 체크할 것까지. 세나의 살림 노트가 고른 살림 추천템을 한곳에 모았습니다.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#2F3A32">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="세나의 살림 노트">
+<meta property="og:title" content="세나의 살림 노트 | 추천템 링크 모음">
+<meta property="og:description" content="고민은 제가 대신, 사기 전 체크할 것까지">
+<meta property="og:url" content="https://feliz74-gif.github.io/sena-living-note/">
+<meta property="og:image" content="https://feliz74-gif.github.io/sena-living-note/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="세나의 살림 노트 | 추천템 링크 모음">
+<meta name="twitter:description" content="고민은 제가 대신, 사기 전 체크할 것까지">
+<meta name="twitter:image" content="https://feliz74-gif.github.io/sena-living-note/og-cover.png">
+<link rel="icon" type="image/png" href="./logo.png">
+<link rel="apple-touch-icon" href="./logo.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --bg:#FAF8F4;
+  --beige:#EDE8DF;
+  --beige-soft:#F3EFE6;
+  --olive:#2F3A32;
+  --olive-soft:#55614F;
+  --muted:#7C8476;
+  --brown:#B66D4B;
+  --brown-ink:#8A4A2F;
+  --brown-tint:#F6EBE2;
+  --line:#E5DED0;
+  --white:#FFFEFB;
+  --radius:16px;
+  --shadow:0 1px 2px rgba(47,58,50,.04), 0 10px 24px -14px rgba(47,58,50,.22);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;
+  background:#EFEAE0;
+  color:var(--olive);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif;
+  font-size:16px;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit}
+
+/* ---------- shell (max 480, centered) ---------- */
+.shell{
+  position:relative;
+  width:100%;
+  max-width:480px;
+  margin:0 auto;
+  background:var(--bg);
+  min-height:100vh;
+  min-height:100dvh;
+}
+@media (min-width:520px){
+  .shell{box-shadow:0 0 60px rgba(47,58,50,.10)}
+}
+
+/* ---------- top fixed disclosure ---------- */
+.legal{
+  position:sticky;
+  top:0;
+  z-index:50;
+  background:var(--olive);
+  color:#F5F1E7;
+  padding:calc(8px + env(safe-area-inset-top)) 14px 8px;
+}
+.legal p{
+  margin:0 auto;
+  max-width:452px;
+  font-size:12px;
+  line-height:1.55;
+  font-weight:500;
+  letter-spacing:-.005em;
+  text-align:center;
+  word-break:keep-all;
+  text-wrap:balance;
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;
+  padding:28px 18px 6px;
+  text-align:center;
+  background:linear-gradient(180deg,#F3EEE4 0%,rgba(250,248,244,0) 100%);
+}
+.brand-mark{
+  width:84px;
+  height:84px;
+  margin:0 auto;
+  border-radius:50%;
+  overflow:hidden;
+  border:1px solid #E7DFD0;
+  box-shadow:0 10px 22px -12px rgba(47,58,50,.38);
+  background:#F7F3EA;
+}
+.brand-mark img{width:100%;height:100%;object-fit:cover}
+.handle{
+  margin:14px 0 3px;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.1em;
+  color:var(--brown-ink);
+}
+.hero h1{
+  margin:0;
+  font-size:27px;
+  line-height:1.25;
+  font-weight:800;
+  letter-spacing:-.02em;
+  color:var(--olive);
+}
+.slogan{
+  margin:9px 0 0;
+  font-size:15px;
+  line-height:1.6;
+  font-weight:500;
+  color:#5B6658;
+  word-break:keep-all;
+  text-wrap:balance;
+}
+.orn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  margin:16px auto 0;
+  color:var(--brown);
+}
+.orn span{display:block;width:34px;height:1px;background:#D8CCB8}
+.orn svg{width:15px;height:15px;flex:none}
+
+/* ---------- channel buttons ---------- */
+.channels{
+  display:grid;
+  gap:9px;
+  margin:18px 0 0;
+  padding:0;
+}
+.ch-btn{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  padding:12px 14px;
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:14px;
+  text-decoration:none;
+  color:var(--olive);
+  box-shadow:0 1px 2px rgba(47,58,50,.04);
+  transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease;
+}
+.ch-btn:hover{border-color:#D8C7B3;transform:translateY(-1px);box-shadow:var(--shadow)}
+.ch-btn:active{transform:scale(.995)}
+.ch-btn:focus-visible{outline:2px solid var(--brown);outline-offset:2px}
+.ch-btn .ic{
+  flex:none;
+  width:34px;
+  height:34px;
+  border-radius:10px;
+  background:var(--beige);
+  display:grid;
+  place-items:center;
+  color:var(--olive);
+}
+.ch-btn .ic svg{width:17px;height:17px}
+.ch-btn .tx{flex:1;text-align:left;min-width:0}
+.ch-btn .tx small{display:block;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.02em;line-height:1.3}
+.ch-btn .tx strong{display:block;font-size:14px;font-weight:700;letter-spacing:-.01em;line-height:1.4;word-break:keep-all}
+.ch-btn .needle{flex:none;width:15px;height:15px;color:var(--brown-ink);transition:transform .15s ease}
+.ch-btn:hover .needle{transform:translateX(2px)}
+
+/* ---------- main list ---------- */
+main{padding:26px 16px 0}
+.sec-head{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:10px;
+  margin:0 2px 12px;
+}
+.sec-head h2{
+  margin:0;
+  font-size:20px;
+  font-weight:800;
+  letter-spacing:-.02em;
+  color:var(--olive);
+}
+.sec-head .sub{
+  margin:0;
+  font-size:12px;
+  font-weight:500;
+  color:var(--muted);
+}
+.tools{display:block}
+.search{position:relative;display:block}
+.search .mag{
+  position:absolute;
+  left:14px;
+  top:50%;
+  transform:translateY(-50%);
+  width:18px;
+  height:18px;
+  color:#8B9385;
+  pointer-events:none;
+}
+.search input{
+  width:100%;
+  height:46px;
+  padding:0 40px 0 41px;
+  border:1.5px solid var(--line);
+  border-radius:14px;
+  background:var(--white);
+  color:var(--olive);
+  font:inherit;
+  font-size:15px;
+  outline:none;
+  -webkit-appearance:none;
+  appearance:none;
+  transition:border-color .15s ease,box-shadow .15s ease;
+}
+.search input::placeholder{color:#9AA193;font-weight:500}
+.search input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+.search input:focus{border-color:var(--brown);box-shadow:0 0 0 4px rgba(182,109,75,.13)}
+.search .clear{
+  position:absolute;
+  right:8px;
+  top:50%;
+  transform:translateY(-50%);
+  width:30px;
+  height:30px;
+  border:0;
+  border-radius:50%;
+  background:var(--beige);
+  color:#5E6859;
+  display:none;
+  place-items:center;
+  cursor:pointer;
+}
+.search .clear.show{display:grid}
+.search .clear svg{width:13px;height:13px}
+
+.chips{
+  display:flex;
+  gap:8px;
+  margin:12px -16px 0;
+  padding:2px 16px 4px;
+  overflow-x:auto;
+  scrollbar-width:none;
+  -webkit-overflow-scrolling:touch;
+}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:none;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:9px 13px;
+  border-radius:999px;
+  border:1px solid var(--line);
+  background:var(--white);
+  color:#4E5A4C;
+  font-size:13.5px;
+  font-weight:600;
+  letter-spacing:-.01em;
+  white-space:nowrap;
+  cursor:pointer;
+  transition:background .15s ease,color .15s ease,border-color .15s ease;
+}
+.chip .n{font-size:11.5px;font-weight:700;color:#8C9486;font-variant-numeric:tabular-nums}
+.chip:hover{border-color:#D3C4B0}
+.chip:focus-visible{outline:2px solid var(--brown);outline-offset:2px}
+.chip.is-on{background:var(--olive);border-color:var(--olive);color:#F7F4EC}
+.chip.is-on .n{color:#BFC8B7}
+
+.count{
+  margin:12px 2px 10px;
+  font-size:12.5px;
+  font-weight:500;
+  color:var(--muted);
+  font-variant-numeric:tabular-nums;
+}
+
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.card[hidden]{display:none}
+.card-link{
+  display:block;
+  padding:15px 16px 13px;
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  text-decoration:none;
+  color:inherit;
+  box-shadow:var(--shadow);
+  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease;
+}
+.card-link:hover{border-color:#D9C6B1;transform:translateY(-2px)}
+.card-link:active{transform:scale(.994)}
+.card-link:focus-visible{outline:2px solid var(--brown);outline-offset:2px}
+.card-top{display:flex;align-items:center;gap:7px;margin:0 0 9px}
+.num{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:4px 9px;
+  border-radius:8px;
+  background:var(--olive);
+  color:#F7F4EC;
+  font-size:12.5px;
+  font-weight:700;
+  letter-spacing:.01em;
+  font-variant-numeric:tabular-nums;
+  line-height:1.2;
+}
+.cat{
+  display:inline-flex;
+  align-items:center;
+  padding:4px 9px;
+  border-radius:8px;
+  background:var(--brown-tint);
+  color:var(--brown-ink);
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:-.005em;
+  line-height:1.2;
+}
+.name{
+  margin:0;
+  font-size:16.5px;
+  line-height:1.45;
+  font-weight:700;
+  letter-spacing:-.015em;
+  color:var(--olive);
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+}
+.price{
+  margin:7px 0 0;
+  font-size:18px;
+  line-height:1.3;
+  font-weight:800;
+  letter-spacing:-.01em;
+  color:var(--olive);
+  font-variant-numeric:tabular-nums;
+}
+.meta-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:4px 8px;
+  margin-top:11px;
+  padding-top:10px;
+  border-top:1px dashed #E8E1D3;
+}
+.meta{
+  margin:0;
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  font-size:12px;
+  font-weight:500;
+  color:var(--muted);
+  font-variant-numeric:tabular-nums;
+}
+.meta svg{width:13px;height:13px;flex:none;color:#9AA193}
+.cue{
+  margin:0 0 0 auto;
+  display:inline-flex;
+  align-items:center;
+  gap:3px;
+  font-size:12px;
+  font-weight:700;
+  color:var(--brown-ink);
+  white-space:nowrap;
+}
+.cue svg{width:13px;height:13px;transition:transform .15s ease}
+.card-link:hover .cue svg{transform:translateX(2px)}
+
+.empty{
+  margin:4px 0 0;
+  padding:36px 18px;
+  text-align:center;
+  border:1px dashed var(--line);
+  border-radius:var(--radius);
+  background:#FCFBF8;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.6;
+}
+.empty svg{width:30px;height:30px;margin:0 auto 10px;color:#B4BAAE}
+.empty strong{display:block;margin:0 0 3px;font-size:15px;font-weight:700;color:var(--olive)}
+.empty[hidden]{display:none}
+
+/* ---------- footer ---------- */
+.foot{
+  margin-top:34px;
+  padding:26px 16px calc(34px + env(safe-area-inset-bottom));
+  border-top:1px solid var(--line);
+  text-align:center;
+}
+.foot h2{
+  margin:0 0 12px;
+  font-size:15px;
+  font-weight:700;
+  letter-spacing:-.01em;
+  color:var(--olive);
+}
+.foot .channels{margin-top:0}
+.disclaimer{
+  margin:20px 0 0;
+  padding:14px 15px;
+  border-radius:14px;
+  background:var(--beige);
+  text-align:left;
+  font-size:12.5px;
+  line-height:1.65;
+  color:#55604F;
+  word-break:keep-all;
+}
+.disclaimer .t{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  margin:0 0 4px;
+  font-size:12.5px;
+  font-weight:700;
+  color:var(--olive);
+}
+.disclaimer .t svg{width:14px;height:14px;flex:none;color:var(--brown-ink)}
+.disclaimer p{margin:0}
+.disclaimer .spon{
+  margin-top:9px;
+  padding-top:9px;
+  border-top:1px solid #DED5C5;
+  font-size:11.5px;
+  line-height:1.55;
+  color:#66705F;
+}
+.copy{
+  margin:20px 0 0;
+  font-size:11.5px;
+  letter-spacing:.03em;
+  color:#93998C;
+}
+
+@media (max-width:359px){
+  .hero h1{font-size:24px}
+  .name{font-size:15.5px}
+  .price{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  .card-link:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <!-- 공정위 대가성 고지 (상단 고정) -->
+  <div class="legal" role="note" aria-label="쿠팡 파트너스 대가성 안내">
+    <p>이 페이지에는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받는 링크가 포함되어 있습니다.</p>
+  </div>
+
+  <header class="hero">
+    <div class="brand-mark">
+      <img src="./logo.png" width="84" height="84" alt="세나의 살림 노트 로고">
+    </div>
+    <p class="handle">@sena_livingnote</p>
+    <h1>세나의 살림 노트</h1>
+    <p class="slogan">고민은 제가 대신,<br>사기 전 체크할 것까지</p>
+    <div class="orn" aria-hidden="true">
+      <span></span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14Z"/><path d="M5 19c3-4 6-7 10-9"/></svg>
+      <span></span>
+    </div>
+
+    <nav class="channels" aria-label="채널 바로가기 (상단)">
+      <a class="ch-btn" href="https://blog.naver.com/rinda2020" target="_blank" rel="noopener noreferrer">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        </span>
+        <span class="tx">
+          <small>NAVER BLOG</small>
+          <strong>세나의 살림 노트 네이버 블로그</strong>
+        </span>
+        <svg class="needle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+      <a class="ch-btn" href="https://www.threads.net/@sena_livingnote" target="_blank" rel="noopener noreferrer">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg>
+        </span>
+        <span class="tx">
+          <small>THREADS</small>
+          <strong>스레드 @sena_livingnote</strong>
+        </span>
+        <svg class="needle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="list-title">
+      <div class="sec-head">
+        <h2 id="list-title">추천템</h2>
+        <p class="sub">최신 호부터 순서대로</p>
+      </div>
+
+      <div class="tools">
+        <label class="search">
+          <svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          <input id="q" type="search" placeholder="호수·이름 검색 (예: 30호)" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="호수 또는 이름으로 검색">
+          <button type="button" class="clear" id="qclear" aria-label="검색어 지우기">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </label>
+
+        <div class="chips" id="chips" role="group" aria-label="카테고리 필터">
+          <button type="button" class="chip is-on" data-cat="전체" aria-pressed="true">전체 <span class="n"></span></button>
+          <button type="button" class="chip" data-cat="인테리어·조명" aria-pressed="false">인테리어·조명 <span class="n"></span></button>
+          <button type="button" class="chip" data-cat="주방·수납" aria-pressed="false">주방·수납 <span class="n"></span></button>
+          <button type="button" class="chip" data-cat="소형가전·디지털" aria-pressed="false">소형가전·디지털 <span class="n"></span></button>
+          <button type="button" class="chip" data-cat="식품·차" aria-pressed="false">식품·차 <span class="n"></span></button>
+        </div>
+
+        <p class="count" id="count" aria-live="polite">전체 10개</p>
+      </div>
+
+      <ol class="cards" id="cards">
+
+        <li class="card" data-cat="인테리어·조명" data-key="30호 헤트라스 프리미엄 대용량 디퓨저 500ml (2개입)">
+          <a class="card-link" href="https://link.coupang.com/a/jU2UJ8CuJ2" target="_blank" rel="noopener noreferrer sponsored">
+            <div class="card-top">
+              <span class="num">30호</span>
+              <span class="cat">인테리어·조명</span>
+            </div>
+            <h3 class="name">헤트라스 프리미엄 대용량 디퓨저 500ml (2개입)</h3>
+            <p class="price">18,800원</p>
+            <div class="meta-row">
+              <p class="meta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+                2026-12-31 확인 · 로켓배송
+              </p>
+              <p class="cue">쿠팡에서 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </p>
+            </div>
+          </a>
+        </li>
+
+        <li class="card" data-cat="소형가전·디지털" data-key="29호 한경희 무선 충전식 보풀제거기 HAAN-FS3000">
+          <a class="card-link" href="https://link.coupang.com/a/jTJLjSl8iy" target="_blank" rel="noopener noreferrer sponsored">
+            <div class="card-top">
+              <span class="num">29호</span>
+              <span class="cat">소형가전·디지털</span>
+            </div>
+            <h3 class="name">한경희 무선 충전식 보풀제거기 HAAN-FS3000</h3>
+            <p class="price">29,500원</p>
+            <div class="meta-row">
+              <p class="meta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+                2026-12-30 확인 · 로켓배송
+              </p>
+              <p class="cue">쿠팡에서 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </p>
+            </div>
+          </a>
+        </li>
+
+        <li class="card" data-cat="소형가전·디지털" data-key="28호 신지모루 Qi2 3in1 무선충전 거치대">
+          <a class="card-link" href="https://link.coupang.com/a/jToby4qVPw" target="_blank" rel="noopener noreferrer sponsored">
+            <div class="card-top">
+              <span class="num">28호</span>
+              <span class="cat">소형가전·디지털</span>
+            </div>
+            <h3 class="name">신지모루 Qi2 3in1 무선충전 거치대</h3>
+            <p class="price">41,900원</p>
+            <div class="meta-row">
+              <p class="meta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+                2026-12-30 확인
+              </p>
+              <p class="cue">쿠팡에서 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </p>
+            </div>
+          </a>
+        </li>
+
+        <li class="card" data-cat="식품·차" data-key="27호 오설록 블루밍 티 기프트 세트 (9종×4입)">
+          <a class="card-link" href="https://link.coupang.com/a/jR4q2wtLIO" target="_blank" rel="noopener noreferrer sponsored">
+            <div class="card-top">
+              <span class="num">27호</span>
+              <span class="cat">식품·차</span>
+            </div>
+            <h3 class="name">오설록 블루밍 티 기프트 세트 (9종×4입)</h3>
+            <p class="price">약 26,820~29,670원</p>
+            <div class="meta-row">
+              <p class="meta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+                2026-12-29 확인 · 로켓배송
+              </p>
+              <p class="cue">쿠팡에서 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </p>
+            </div>
+          </a>
+        </li>
+
+        <li class="card" data-cat="주방·수납" data-key="25호 도블레 칼집나지 않는 항균 도마 세트">
+          <a class="card-link" href="https://link.coupang.com/a/jQpGWVixga" target="_blank" rel="noopener noreferrer sponsored">
+            <div class="card-top">
+              <span class="num">25호</span>
+              <span class="cat">주방·수납</span>
+            </div>
+            <h3 class="name">도블레 칼집나지 않는 항균 도마 세트</h3>
+            <p class="price">47,920원</p>
+            <div class="meta-row">
+              <p class="meta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+                2026-12-28 확인 · 로켓배송
+              </p>
+              <p class="cue">쿠팡에서 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </p>
+            </div>
+          </a>
+        </li>
+
+        <li class="card" data-cat="주방·수납" data-key="24호 라즈웰 이동식 트롤리 수납함 5단">
+          <a class="card-link" href="https://link.coupang.com/a/jP4u1ZW8qG" target="_blank" rel="noopener noreferrer sponsored">
+            <div class="card-top">
+              <span class="num">24호</span>
+              <span class="cat">주방·수납</span>
+            </div>
+            <h3 class="name">라즈웰 이동식 트롤리 수납함 5단</h3>
+            <p class="price">39,800원</p>
+            <div class="meta-row">
+              <p class="meta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+                2026-12-28 확인 · 로켓배송
+              </p>
+              <p class="cue">쿠팡에서 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </p>
+            </div>
+          </a>
+        </li>
+
+        <li class="card" data-cat="인테리어·조명" data-key="21호 코멧 업라이트 거실스탠드 LED전구포함">
+          <a class="card-link" href="https://link.coupang.com/a/jM6cPbFYB2" target="_blank" rel="noopener noreferrer sponsored">
+            <div class="card-top">
+              <span class="num">21호</span>
+              <span class="cat">인테리어·조명</span>
+            </div>
+            <h3 class="name">코멧 업라이트 거실스탠드 LED전구포함</h3>
+            <p class="price">17,320원</p>
+            <div class="meta-row">
+              <p class="meta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+                2026-12-26 확인 · 로켓배송
+              </p>
+              <p class="cue">쿠팡에서 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </p>
+            </div>
+          </a>
+        </li>
+
+        <li class="card" data-cat="식품·차" data-key="19호 쿠캣 딸기쏙우유 찹쌀떡 냉동 9개입">
+          <a class="card-link" href="https://link.coupang.com/a/jLq74ulJ48" target="_blank" rel="noopener noreferrer sponsored">
+            <div class="card-top">
+              <span class="num">19호</span>
+              <span class="cat">식품·차</span>
+            </div>
+            <h3 class="name">쿠캣 딸기쏙우유 찹쌀떡 냉동 9개입</h3>
+            <p class="price">13,900원</p>
+            <div class="meta-row">
+              <p class="meta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+                2026-12-25 확인 · 로켓프레시
+              </p>
+              <p class="cue">쿠팡에서 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </p>
+            </div>
+          </a>
+        </li>
+
+        <li class="card" data-cat="인테리어·조명" data-key="18호 헤이루미 비비드 단스탠드 (04 쥬디)">
+          <a class="card-link" href="https://link.coupang.com/a/jK6f1brJrU" target="_blank" rel="noopener noreferrer sponsored">
+            <div class="card-top">
+              <span class="num">18호</span>
+              <span class="cat">인테리어·조명</span>
+            </div>
+            <h3 class="name">헤이루미 비비드 단스탠드 (04 쥬디)</h3>
+            <p class="price">23,120원</p>
+            <div class="meta-row">
+              <p class="meta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+                2026-12-25 확인 · 로켓배송
+              </p>
+              <p class="cue">쿠팡에서 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </p>
+            </div>
+          </a>
+        </li>
+
+        <li class="card" data-cat="소형가전·디지털" data-key="13호 네스프레소 에센자 미니 C30 화이트">
+          <a class="card-link" href="https://link.coupang.com/a/jHLCyovjLU" target="_blank" rel="noopener noreferrer sponsored">
+            <div class="card-top">
+              <span class="num">13호</span>
+              <span class="cat">소형가전·디지털</span>
+            </div>
+            <h3 class="name">네스프레소 에센자 미니 C30 화이트</h3>
+            <p class="price">129,260원</p>
+            <div class="meta-row">
+              <p class="meta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+                2026-12-23 확인 · 로켓배송
+              </p>
+              <p class="cue">쿠팡에서 보기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </p>
+            </div>
+          </a>
+        </li>
+
+      </ol>
+
+      <div class="empty" id="empty" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+        <strong>찾으시는 추천템이 없어요</strong>
+        호수나 이름을 다시 확인해 보세요.
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <h2>다른 채널에서도 만나요</h2>
+    <nav class="channels" aria-label="채널 바로가기 (하단)">
+      <a class="ch-btn" href="https://blog.naver.com/rinda2020" target="_blank" rel="noopener noreferrer">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        </span>
+        <span class="tx">
+          <small>NAVER BLOG</small>
+          <strong>세나의 살림 노트 네이버 블로그</strong>
+        </span>
+        <svg class="needle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+      <a class="ch-btn" href="https://www.threads.net/@sena_livingnote" target="_blank" rel="noopener noreferrer">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg>
+        </span>
+        <span class="tx">
+          <small>THREADS</small>
+          <strong>스레드 @sena_livingnote</strong>
+        </span>
+        <svg class="needle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+    </nav>
+
+    <div class="disclaimer">
+      <p class="t">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.6v.2"/></svg>
+        구매 전 꼭 확인해 주세요
+      </p>
+      <p>가격·재고·옵션은 확인 날짜 기준이며 변동될 수 있습니다. 구매 전 상품 페이지에서 다시 확인해 주세요.</p>
+      <p class="spon">이 페이지에는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받는 링크가 포함되어 있습니다.</p>
+    </div>
+
+    <p class="copy">© 세나의 살림 노트 · @sena_livingnote</p>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var q = document.getElementById('q');
+  var qclear = document.getElementById('qclear');
+  var countEl = document.getElementById('count');
+  var empty = document.getElementById('empty');
+  var total = cards.length;
+  var activeCat = '전체';
+
+  function norm(s) {
+    return String(s || '').toLowerCase().replace(/\s+/g, '');
+  }
+
+  // fill chip counts from actual cards
+  chips.forEach(function (chip) {
+    var cat = chip.getAttribute('data-cat');
+    var n = cat === '전체' ? total : cards.filter(function (c) { return c.getAttribute('data-cat') === cat; }).length;
+    var badge = chip.querySelector('.n');
+    if (badge) badge.textContent = n;
+  });
+
+  function apply() {
+    var term = norm(q.value);
+    var shown = 0;
+
+    cards.forEach(function (card) {
+      var okCat = activeCat === '전체' || card.getAttribute('data-cat') === activeCat;
+      var okTerm = !term || norm(card.getAttribute('data-key')).indexOf(term) !== -1;
+      var ok = okCat && okTerm;
+      if (ok) { card.removeAttribute('hidden'); shown++; }
+      else { card.setAttribute('hidden', ''); }
+    });
+
+    qclear.classList.toggle('show', q.value.length > 0);
+    empty.hidden = shown !== 0;
+
+    if (activeCat === '전체' && !term) {
+      countEl.textContent = '전체 ' + total + '개';
+    } else if (shown === 0) {
+      countEl.textContent = '조건에 맞는 추천템이 없어요';
+    } else {
+      countEl.textContent = '조건에 맞는 ' + shown + '개';
+    }
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      activeCat = chip.getAttribute('data-cat');
+      chips.forEach(function (c) {
+        var on = c === chip;
+        c.classList.toggle('is-on', on);
+        c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      apply();
+    });
+  });
+
+  q.addEventListener('input', apply);
+  q.addEventListener('search', apply);
+
+  qclear.addEventListener('click', function () {
+    q.value = '';
+    apply();
+    q.focus();
+  });
+
+  // '/' focuses the search box
+  document.addEventListener('keydown', function (e) {
+    if (e.key === '/' && document.activeElement !== q && !e.metaKey && !e.ctrlKey && !e.altKey) {
+      e.preventDefault();
+      q.focus();
+    }
+  });
+
+  apply();
+})();
+</script>
+</body>
+</html>
